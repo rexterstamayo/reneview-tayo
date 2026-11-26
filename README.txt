@@ -1,15 +1,10 @@
-RENEview Tayo – Installable PWA
+RENEview Tayo PWA v2
 
-This is a Progressive Web App package.
+Replace the previous four website files in your GitHub repository with the files in this ZIP:
+index.html, manifest.webmanifest, sw.js, icon.svg.
 
-IMPORTANT: To install it as an app, host these files on an HTTPS website. A ZIP opened directly on your phone cannot install as a PWA.
+Upload these four files to the repository root and choose Commit changes. GitHub Pages will redeploy automatically.
 
-Easiest publishing route:
-1. Create a free account on GitHub.
-2. Create a public repository named reneview-tayo.
-3. Upload all four files (index.html, manifest.webmanifest, sw.js, icon.svg) to the repository root.
-4. In Settings > Pages, choose Deploy from branch, select main and /(root), then Save.
-5. Open the published HTTPS URL in Chrome on Android.
-6. Chrome menu (⋮) > Install app / Add to Home screen.
+Supported extraction: PDF (text-based PDFs), PPTX, DOCX, TXT, MD, CSV, JPG/JPEG/PNG (OCR). Extraction libraries load from CDNs, so first-time extraction requires internet. Old .PPT is not supported; convert to .PPTX first. Scanned PDFs may need OCR separately.
 
-Data is stored locally in browser storage. Export backups regularly. This starter is an offline-first prototype; true AI and PDF/PPT/OCR processing need a backend/API.
+Important limitation: this is a source-faithful organizer, not a connected generative AI. It formats and preserves extracted lesson text; it does not create ChatGPT-level summaries or reliable AI questions. A secure backend and AI API are required for that. Do not put API keys in public GitHub files.
