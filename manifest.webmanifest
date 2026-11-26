@@ -1,0 +1,17 @@
+{
+  "name": "RENEview Tayo \u2013 Your Personal AI Study Companion",
+  "short_name": "RENEview Tayo",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fa",
+  "theme_color": "#173f70",
+  "description": "Study companion for PSUnians",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
